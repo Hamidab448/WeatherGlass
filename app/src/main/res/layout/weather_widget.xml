@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:orientation="vertical"
+    android:padding="14dp" android:background="@drawable/glass_panel">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/city" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="در حال دریافت موقعیت…" android:textColor="#FFFFFF"
+            android:textSize="16sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/updated" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="LIVE" android:textColor="#8FFFC2" android:textSize="10sp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="4dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/temp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="--°" android:textColor="#FFFFFF" android:textSize="42sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/condition" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="در حال بارگذاری هوا…" android:textColor="#DCEBFF" android:textSize="13sp"/>
+            <TextView android:id="@+id/feels" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="احساس‌شده --°" android:textColor="#B9D0EC" android:textSize="11sp"/>
+        </LinearLayout>
+        <ImageView android:id="@+id/weather_art" android:layout_width="104dp" android:layout_height="104dp"
+            android:scaleType="fitCenter" android:src="@drawable/weather_partly" android:contentDescription="Weather illustration"/>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#55D5E8FF"
+        android:layout_marginTop="8dp" android:layout_marginBottom="7dp"/>
+    <TextView android:id="@+id/details" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="رطوبت --٪   •   باد -- km/h   •   فشار -- hPa"
+        android:textColor="#E7F3FF" android:textSize="11sp"/>
+    <TextView android:id="@+id/forecast" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="پیش‌بینی ساعتی پس از دریافت داده نمایش داده می‌شود"
+        android:textColor="#BFD5EF" android:textSize="10sp" android:paddingTop="7dp"/>
+</LinearLayout>
